@@ -4,12 +4,12 @@
 
 <div align="center">
 
-[![Release](https://img.shields.io/github/v/release/whxvreu/njleep-updates?style=for-the-badge&label=release&color=fbd45c&labelColor=0b0916)](https://github.com/whxvreu/njleep-updates/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows_10%2F11-x64-67e8f9?style=for-the-badge&logo=windows11&logoColor=0b0916&labelColor=0b0916)](https://github.com/whxvreu/njleep-updates/releases/latest)
+[![Release](https://img.shields.io/github/v/release/whxvreu/nJleep?style=for-the-badge&label=release&color=fbd45c&labelColor=0b0916)](https://github.com/whxvreu/nJleep/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows_10%2F11-x64-67e8f9?style=for-the-badge&logo=windows11&logoColor=0b0916&labelColor=0b0916)](https://github.com/whxvreu/nJleep/releases/latest)
 [![Electron](https://img.shields.io/badge/Electron-44-a78bfa?style=for-the-badge&logo=electron&logoColor=white&labelColor=0b0916)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React-19-f472b6?style=for-the-badge&logo=react&logoColor=white&labelColor=0b0916)](https://react.dev/)
 
-<a href="https://github.com/whxvreu/njleep-updates/releases/latest"><b>⬇ Скачать для Windows</b></a>
+<a href="https://github.com/whxvreu/nJleep/releases/latest"><b>⬇ Скачать для Windows</b></a>
 &nbsp;·&nbsp;
 <a href="https://whxvreu.github.io/njleep-site/"><b>✦ Сайт и генератор карточек</b></a>
 &nbsp;·&nbsp;
@@ -136,7 +136,7 @@
 
 ## 📥 Установка
 
-1. Открой [последний релиз](https://github.com/whxvreu/njleep-updates/releases/latest).
+1. Открой [последний релиз](https://github.com/whxvreu/nJleep/releases/latest).
 2. Скачай `njleep-player-<версия>-setup.exe` и запусти установщик.
 3. Готово — плеер сам проверит обновления при следующем запуске.
 
@@ -165,7 +165,7 @@
 
 **v1.1.28–1.1.30** — режим Pulse и его настройки, карточки трека, подключение Spotify и плейлисты.
 
-[Все релизы и полный changelog →](https://github.com/whxvreu/njleep-updates/releases)
+[Все релизы и полный changelog →](https://github.com/whxvreu/nJleep/releases)
 
 ## 🧩 Стек
 
@@ -176,5 +176,5 @@
 ---
 
 <div align="center">
-  <sub>Сделано с ♥ и Web Audio · <a href="https://whxvreu.github.io/njleep-site/">сайт</a> · <a href="https://github.com/whxvreu/njleep-updates/releases">релизы</a></sub>
+  <sub>Сделано с ♥ и Web Audio · <a href="https://whxvreu.github.io/njleep-site/">сайт</a> · <a href="https://github.com/whxvreu/nJleep/releases">релизы</a></sub>
 </div>
