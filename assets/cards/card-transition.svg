@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="nJleep — идеальный стык: beatmatch-переход Midnight Drive → Solar Tide">
+<defs>
+    <linearGradient id="trBg" x1="0" y1="0" x2="1080" y2="1350" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#07060f"/><stop offset="0.52" stop-color="#0c091a"/><stop offset="1" stop-color="#07060f"/></linearGradient>
+    <radialGradient id="trGlowViolet" cx="140" cy="250" r="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.42"/><stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.13"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="trGlowWarm" cx="985" cy="380" r="410" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fb923c" stop-opacity="0.19"/><stop offset="0.55" stop-color="#f472b6" stop-opacity="0.06"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="trGlowCyan" cx="940" cy="900" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.2"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trTitleGrad" x1="80" y1="140" x2="620" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#eee9ff"/><stop offset="1" stop-color="#b9a4ff"/></linearGradient>
+    <linearGradient id="trPanel" x1="80" y1="280" x2="1000" y2="478" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#16122c"/><stop offset="0.55" stop-color="#110e21"/><stop offset="1" stop-color="#0c0a19"/></linearGradient>
+    <linearGradient id="trWavePanel" x1="80" y1="520" x2="1000" y2="852" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#110e22"/><stop offset="0.55" stop-color="#0d0b1b"/><stop offset="1" stop-color="#0a0816"/></linearGradient>
+    <linearGradient id="trOverlapFill" x1="356" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.15"/><stop offset="0.5" stop-color="#818cf8" stop-opacity="0.095"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0.16"/></linearGradient>
+    <linearGradient id="trWaveOut" x1="112" y1="0" x2="968" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset="0.06" stop-color="#a78bfa" stop-opacity="0.86"/><stop offset="0.34" stop-color="#c4b5fd"/><stop offset="0.48" stop-color="#a78bfa" stop-opacity="0.86"/><stop offset="0.6" stop-color="#a78bfa" stop-opacity="0.3"/><stop offset="0.68" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+    <linearGradient id="trWaveIn" x1="112" y1="0" x2="968" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#67e8f9" stop-opacity="0"/><stop offset="0.28" stop-color="#67e8f9" stop-opacity="0"/><stop offset="0.38" stop-color="#22d3ee" stop-opacity="0.5"/><stop offset="0.52" stop-color="#67e8f9" stop-opacity="0.94"/><stop offset="0.7" stop-color="#a5f3fc"/><stop offset="0.93" stop-color="#67e8f9" stop-opacity="0.92"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.3"/></linearGradient>
+    <linearGradient id="trConnector" x1="512" y1="352" x2="568" y2="406" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <linearGradient id="trTile" x1="80" y1="952" x2="1000" y2="1156" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#15112a"/><stop offset="0.5" stop-color="#100d20"/><stop offset="1" stop-color="#0c0a18"/></linearGradient>
+    <linearGradient id="trBpmGrad" x1="108" y1="1010" x2="430" y2="1070" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#e4dcff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="trCamGrad" x1="578" y1="1010" x2="860" y2="1075" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#a5f3fc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <linearGradient id="trFootLine" x1="80" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.7" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <pattern id="trDots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.05" fill="#ffffff" fill-opacity="0.6"/></pattern>
+    <linearGradient id="trDotsFade" x1="0" y1="0" x2="1080" y2="1350" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <mask id="trDotsMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1350"><rect width="1080" height="1350" fill="url(#trDotsFade)"/></mask>
+    <filter id="trWaveGlow" x="-4%" y="-60%" width="108%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="trConnectorBlur" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="trPanelShadow" x="-10%" y="-20%" width="120%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.34"/></filter>
+    <filter id="trConnectorShadow" x="-20%" y="-30%" width="140%" height="170%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000000" flood-opacity="0.42"/></filter>
+    <clipPath id="trClipA"><rect x="104" y="304" width="150" height="150" rx="24"/></clipPath>
+    <clipPath id="trClipB"><rect x="588" y="304" width="150" height="150" rx="24"/></clipPath>
+  
+</defs>
+
+  <rect width="1080" height="1350" fill="url(#trBg)"/>
+  <circle cx="140" cy="250" r="500" fill="url(#trGlowViolet)"/>
+  <circle cx="985" cy="380" r="410" fill="url(#trGlowWarm)"/>
+  <circle cx="940" cy="900" r="380" fill="url(#trGlowCyan)"/>
+  <rect width="1080" height="1350" fill="url(#trDots)" mask="url(#trDotsMask)" opacity="0.6"/>
+  <g><circle cx="679.9" cy="86.7" r="0.82" fill="#a5f3fc" opacity="0.27"/><circle cx="708.6" cy="606.4" r="0.95" fill="#a5f3fc" opacity="0.13"/><circle cx="132.1" cy="69.8" r="0.71" fill="#a5f3fc" opacity="0.18"/><circle cx="517.1" cy="717.5" r="0.65" fill="#a5f3fc" opacity="0.32"/><circle cx="859.6" cy="93.7" r="0.9" fill="#fde68a" opacity="0.37"/><circle cx="686.5" cy="615.7" r="0.55" fill="#fde68a" opacity="0.34"/><circle cx="242.1" cy="28.9" r="0.72" fill="#ffffff" opacity="0.16"/><circle cx="350" cy="535.8" r="0.61" fill="#a5f3fc" opacity="0.21"/><circle cx="719.2" cy="468" r="0.57" fill="#ffffff" opacity="0.19"/><circle cx="967.4" cy="305.6" r="1.13" fill="#e4dcff" opacity="0.2"/><circle cx="935.9" cy="28" r="1" fill="#e4dcff" opacity="0.25"/><circle cx="551" cy="799.3" r="1.39" fill="#fde68a" opacity="0.24"/><circle cx="230.4" cy="35" r="0.6" fill="#a5f3fc" opacity="0.13"/><circle cx="614.2" cy="138.6" r="1.43" fill="#ffffff" opacity="0.2"/><circle cx="1046.5" cy="302.1" r="1.08" fill="#e4dcff" opacity="0.28"/><circle cx="656.1" cy="2.9" r="0.93" fill="#e4dcff" opacity="0.21"/><circle cx="1053.1" cy="187.6" r="1.37" fill="#ffffff" opacity="0.22"/><circle cx="51.8" cy="865.9" r="0.56" fill="#e4dcff" opacity="0.23"/><circle cx="761.2" cy="328.5" r="1.01" fill="#ffffff" opacity="0.37"/><circle cx="846.4" cy="632.2" r="1.16" fill="#ffffff" opacity="0.12"/><circle cx="97.3" cy="401.4" r="0.6" fill="#e4dcff" opacity="0.34"/><circle cx="65.9" cy="389.7" r="1.11" fill="#fde68a" opacity="0.16"/><circle cx="103.1" cy="204.8" r="1.05" fill="#e4dcff" opacity="0.37"/><circle cx="55.1" cy="131.7" r="0.64" fill="#a5f3fc" opacity="0.37"/><circle cx="1051" cy="150" r="0.55" fill="#e4dcff" opacity="0.35"/><circle cx="769" cy="879.8" r="0.63" fill="#e4dcff" opacity="0.21"/><circle cx="1031.3" cy="42.5" r="0.89" fill="#ffffff" opacity="0.2"/><circle cx="662.2" cy="634.7" r="0.76" fill="#ffffff" opacity="0.38"/><circle cx="750.3" cy="310.8" r="0.7" fill="#fde68a" opacity="0.17"/><circle cx="1036.7" cy="417.4" r="1.04" fill="#e4dcff" opacity="0.3"/><circle cx="757.1" cy="754.4" r="0.6" fill="#fde68a" opacity="0.27"/><circle cx="646.3" cy="606" r="1.02" fill="#e4dcff" opacity="0.16"/><circle cx="547.9" cy="579.1" r="0.6" fill="#e4dcff" opacity="0.14"/><circle cx="341.1" cy="303.4" r="0.98" fill="#ffffff" opacity="0.36"/><circle cx="571.7" cy="560.4" r="0.55" fill="#fde68a" opacity="0.4"/><circle cx="364.5" cy="108.7" r="1.04" fill="#ffffff" opacity="0.3"/><circle cx="875.1" cy="486.8" r="1.34" fill="#ffffff" opacity="0.39"/><circle cx="335" cy="497.6" r="0.97" fill="#fde68a" opacity="0.17"/></g>
+
+  <!-- header -->
+  <g transform="translate(80 68) scale(0.875)">
+  <defs>
+    <linearGradient id="trBrand-bg" x1="7.5" y1="5" x2="56.25" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1b1740"/><stop offset="0.55" stop-color="#0e1128"/><stop offset="1" stop-color="#070a16"/></linearGradient>
+    <radialGradient id="trBrand-glow" cx="0" cy="0" r="1" gradientTransform="translate(26.9 26.9) rotate(90) scale(33.8)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trBrand-moon" x1="11.9" y1="14.4" x2="45" y2="51.9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e4dcff"/><stop offset="0.35" stop-color="#a78bfa"/><stop offset="0.72" stop-color="#7dd3fc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <linearGradient id="trBrand-play" x1="35" y1="27.5" x2="47.5" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#ffc93c"/></linearGradient>
+    <mask id="trBrand-mask"><rect width="64" height="64" fill="#ffffff"/><circle cx="35.4" cy="27.4" r="16.4" fill="#000000"/></mask>
+    <filter id="trBrand-shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#8b5cf6" flood-opacity="0.55"/></filter>
+  </defs>
+  <rect width="64" height="64" rx="14.2" fill="url(#trBrand-bg)"/>
+  <rect width="64" height="64" rx="14.2" fill="url(#trBrand-glow)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.7" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+  <g filter="url(#trBrand-shadow)"><circle cx="29.4" cy="33.8" r="18.75" fill="url(#trBrand-moon)" mask="url(#trBrand-mask)"/></g>
+  <path d="M 36.5 28.2 L 46.6 33.3 L 36.5 38.4 Z" fill="url(#trBrand-play)" stroke="url(#trBrand-play)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ffe98a"><path d="M 48.25 14.9 l 0.94 2.5 2.5 0.94 -2.5 0.94 -0.94 2.5 -0.94 -2.5 -2.5 -0.94 2.5 -0.94 z" opacity="0.92"/><circle cx="43.7" cy="11.9" r="0.69" opacity="0.7"/><circle cx="53.2" cy="19.7" r="0.5" opacity="0.6"/></g>
+</g>
+  <text x="150" y="106" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity="0.95" letter-spacing="-0.6">nJleep</text>
+  <g>
+    <rect x="854" y="70" width="146" height="44" rx="22" fill="#67e8f9" fill-opacity="0.07" stroke="#67e8f9" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle cx="878" cy="92" r="4.2" fill="#67e8f9"/>
+    <text x="892" y="98.2" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#ffffff" opacity="0.88">переход</text>
+  </g>
+
+  <!-- title -->
+  <text x="78" y="196" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="64" font-weight="800" fill="url(#trTitleGrad)" letter-spacing="-1.6">Идеальный стык</text>
+  <text x="82" y="242" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="23" font-weight="500" fill="#ffffff" opacity="0.56">beatmatch-переход без паузы и лишних движений</text>
+  <text x="1000" y="242" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="end" letter-spacing="2.6">EQUAL-POWER · 8 ТАКТОВ</text>
+
+  <!-- track panels -->
+  <g filter="url(#trPanelShadow)">
+    <g>
+    <rect x="80" y="280" width="436" height="198" rx="32" fill="url(#trPanel)" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <rect x="81" y="281" width="434" height="54" rx="31" fill="#ffffff" fill-opacity="0.028"/>
+    <g clip-path="url(#trClipA)">
+      <image x="104" y="304" width="150" height="150" preserveAspectRatio="xMidYMid slice" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIiB2aWV3Qm94PSIwIDAgODAwIDgwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwOTA1MTgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjQ4IiBzdG9wLWNvbG9yPSIjMWUwYjNlIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC43MiIgc3RvcC1jb2xvcj0iIzViMWE2ZSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMjA3MWYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9InN1biIgY3g9IjAuNSIgY3k9IjAuNSIgcj0iMC41Ij4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZlMDhhIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI2ZmNWZhMiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhMzMwZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic3VuRGlzYyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmU3YTAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjUiIHN0b3AtY29sb3I9IiNmZjZmYTgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOGIzZGZmIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJyb2FkIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFkMGYzOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNzAzMGYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImN5YW4iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMjJkM2VlIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjUiIHN0b3AtY29sb3I9IiM2N2U4ZjkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjJkM2VlIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBpbmsiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjQ3MmI2IiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjUiIHN0b3AtY29sb3I9IiNmOWE4ZDQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjQ3MmI2IiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8ZmlsdGVyIGlkPSJiNiI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNiIvPjwvZmlsdGVyPgogICAgPGZpbHRlciBpZD0iYjE2Ij48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxNiIvPjwvZmlsdGVyPgogICAgPGZpbHRlciBpZD0iYjI4Ij48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIyOCIvPjwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgZmlsbD0idXJsKCNza3kpIi8+CgogIDwhLS0gc3RhcnMgLS0+CiAgPGcgZmlsbD0iI2ZmZiI+CiAgICA8Y2lyY2xlIGN4PSI5NiIgY3k9Ijg4IiByPSIxLjYiIG9wYWNpdHk9Ii43Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMTIiIGN5PSI1MiIgcj0iMS4yIiBvcGFjaXR5PSIuNSIvPgogICAgPGNpcmNsZSBjeD0iNjQwIiBjeT0iNzAiIHI9IjEuOCIgb3BhY2l0eT0iLjgiLz4KICAgIDxjaXJjbGUgY3g9IjcxOCIgY3k9IjE1MCIgcj0iMS4yIiBvcGFjaXR5PSIuNSIvPgogICAgPGNpcmNsZSBjeD0iNTA4IiBjeT0iNDAiIHI9IjEuMiIgb3BhY2l0eT0iLjQiLz4KICAgIDxjaXJjbGUgY3g9IjE0MCIgY3k9IjE4MCIgcj0iMS4zIiBvcGFjaXR5PSIuNSIvPgogICAgPGNpcmNsZSBjeD0iNjkyIiBjeT0iMjQ4IiByPSIxLjUiIG9wYWNpdHk9Ii40NSIvPgogIDwvZz4KCiAgPCEtLSBob3Jpem9uIGdsb3cgLS0+CiAgPGVsbGlwc2UgY3g9IjQwMCIgY3k9IjQ1MiIgcng9IjM2MCIgcnk9IjE1MCIgZmlsbD0iI2ZmNWZhMiIgb3BhY2l0eT0iLjI4IiBmaWx0ZXI9InVybCgjYjI4KSIvPgogIDxjaXJjbGUgY3g9IjQwMCIgY3k9IjQzMCIgcj0iMjUwIiBmaWxsPSJ1cmwoI3N1bikiLz4KCiAgPCEtLSBzdW4gZGlzYyB3aXRoIHN0cmlwZSBjdXRzIC0tPgogIDxnPgogICAgPGNsaXBQYXRoIGlkPSJzdW5DbGlwIj48Y2lyY2xlIGN4PSI0MDAiIGN5PSI0MjAiIHI9IjE0MiIvPjwvY2xpcFBhdGg+CiAgICA8ZyBjbGlwLXBhdGg9InVybCgjc3VuQ2xpcCkiPgogICAgICA8cmVjdCB4PSIyNTAiIHk9IjI3MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9InVybCgjc3VuRGlzYykiLz4KICAgICAgPGcgZmlsbD0iIzFhMGEzNCI+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSI0NTIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNyIvPgogICAgICAgIDxyZWN0IHg9IjI1MCIgeT0iNDc2IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjExIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSI1MDYiIHdpZHRoPSIzMDAiIGhlaWdodD0iMTYiLz4KICAgICAgICA8cmVjdCB4PSIyNTAiIHk9IjU0MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMiIvPgogICAgICA8L2c+CiAgICA8L2c+CiAgPC9nPgoKICA8IS0tIGNpdHkgc2lsaG91ZXR0ZSAtLT4KICA8ZyBmaWxsPSIjMGIwNjIwIj4KICAgIDxyZWN0IHg9IjAiIHk9IjQzNiIgd2lkdGg9IjYyIiBoZWlnaHQ9IjIzMCIvPgogICAgPHJlY3QgeD0iNTgiIHk9IjQ3MCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjIwMCIvPgogICAgPHJlY3QgeD0iOTgiIHk9IjQyMCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjI1MCIvPgogICAgPHJlY3QgeD0iMTMyIiB5PSI0ODYiIHdpZHRoPSI1OCIgaGVpZ2h0PSIxODAiLz4KICAgIDxyZWN0IHg9IjE4NiIgeT0iNDUyIiB3aWR0aD0iNDAiIGhlaWdodD0iMjE0Ii8+CiAgICA8cmVjdCB4PSI1NzQiIHk9IjQ0NiIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjIyMCIvPgogICAgPHJlY3QgeD0iNjE2IiB5PSI0ODIiIHdpZHRoPSI1NiIgaGVpZ2h0PSIxODQiLz4KICAgIDxyZWN0IHg9IjY2OCIgeT0iNDI0IiB3aWR0aD0iNDAiIGhlaWdodD0iMjQyIi8+CiAgICA8cmVjdCB4PSI3MDQiIHk9IjQ2OCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjE5OCIvPgogICAgPHJlY3QgeD0iNzUyIiB5PSI0NDIiIHdpZHRoPSI0OCIgaGVpZ2h0PSIyMjQiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZDk4YSIgb3BhY2l0eT0iLjg1Ij4KICAgIDxyZWN0IHg9IjE0IiB5PSI0NTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSIzMCIgeT0iNDU2IiB3aWR0aD0iNiIgaGVpZ2h0PSI5Ii8+PHJlY3QgeD0iMTQiIHk9IjQ4MiIgd2lkdGg9IjYiIGhlaWdodD0iOSIvPjxyZWN0IHg9IjM4IiB5PSI1MDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz4KICAgIDxyZWN0IHg9IjcyIiB5PSI0OTIiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSI4NiIgeT0iNTE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iNzIiIHk9IjU0MCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPgogICAgPHJlY3QgeD0iMTEwIiB5PSI0NDQiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSIxMjAiIHk9IjQ3MCIgd2lkdGg9IjYiIGhlaWdodD0iOSIvPjxyZWN0IHg9IjExMCIgeT0iNTAwIiB3aWR0aD0iNiIgaGVpZ2h0PSI5Ii8+CiAgICA8cmVjdCB4PSIxNDgiIHk9IjUwNiIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjE2NCIgeT0iNTMwIiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iMTcyIiB5PSI1MDYiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz4KICAgIDxyZWN0IHg9IjE5OCIgeT0iNDc0IiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iMjEwIiB5PSI0OTgiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSIxOTgiIHk9IjUyNCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPgogICAgPHJlY3QgeD0iNTg4IiB5PSI0NzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSI2MDIiIHk9IjQ5MiIgd2lkdGg9IjYiIGhlaWdodD0iOSIvPjxyZWN0IHg9IjU4OCIgeT0iNTE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI5Ii8+CiAgICA8cmVjdCB4PSI2MzAiIHk9IjUwNiIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjY0OCIgeT0iNTMwIiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iNjU2IiB5PSI1MDQiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz4KICAgIDxyZWN0IHg9IjY4MCIgeT0iNDQ4IiB3aWR0aD0iNiIgaGVpZ2h0PSI5Ii8+PHJlY3QgeD0iNjk0IiB5PSI0NzQiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz48cmVjdCB4PSI2ODAiIHk9IjUwMCIgd2lkdGg9IjYiIGhlaWdodD0iOSIvPgogICAgPHJlY3QgeD0iNzE4IiB5PSI0OTAiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSI3MzQiIHk9IjUxNCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjcyMCIgeT0iNTQwIiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+CiAgICA8cmVjdCB4PSI3NjYiIHk9IjQ2NiIgd2lkdGg9IjYiIGhlaWdodD0iOSIvPjxyZWN0IHg9Ijc4MiIgeT0iNDkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI5Ii8+PHJlY3QgeD0iNzY2IiB5PSI1MTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiLz4KICA8L2c+CgogIDwhLS0gcm9hZCAtLT4KICA8cGF0aCBkPSJNMzMwIDQ3MCBMNDcwIDQ3MCBMODAwIDgwMCBMMCA4MDAgWiIgZmlsbD0idXJsKCNyb2FkKSIvPgogIDxnIGZpbHRlcj0idXJsKCNiNikiIG9wYWNpdHk9Ii45NSI+CiAgICA8cGF0aCBkPSJNMzM0IDQ3MCBMMTUyIDgwMCIgc3Ryb2tlPSIjZjQ3MmI2IiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiLz4KICAgIDxwYXRoIGQ9Ik00NjYgNDcwIEw2NDggODAwIiBzdHJva2U9IiMyMmQzZWUiIHN0cm9rZS13aWR0aD0iNyIgZmlsbD0ibm9uZSIvPgogIDwvZz4KICA8ZyBmaWx0ZXI9InVybCgjYjE2KSIgb3BhY2l0eT0iLjY1Ij4KICAgIDxwYXRoIGQ9Ik0zMzQgNDcwIEwxNTIgODAwIiBzdHJva2U9IiNmZjVmYTIiIHN0cm9rZS13aWR0aD0iMTYiIGZpbGw9Im5vbmUiLz4KICAgIDxwYXRoIGQ9Ik00NjYgNDcwIEw2NDggODAwIiBzdHJva2U9IiMyMmQzZWUiIHN0cm9rZS13aWR0aD0iMTYiIGZpbGw9Im5vbmUiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjZmZlN2EwIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHJlY3QgeD0iMzk3IiB5PSI0ODYiIHdpZHRoPSI2IiBoZWlnaHQ9IjI2IiByeD0iMyIgZmlsbD0iI2ZmZTdhMCIvPgogICAgPHJlY3QgeD0iMzk0IiB5PSI1MzYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIzOCIgcng9IjUiIGZpbGw9IiNmZmU3YTAiLz4KICAgIDxyZWN0IHg9IjM4OCIgeT0iNjA2IiB3aWR0aD0iMjQiIGhlaWdodD0iNTYiIHJ4PSI5IiBmaWxsPSIjZmZlN2EwIi8+CiAgICA8cmVjdCB4PSIzNzgiIHk9IjcwMCIgd2lkdGg9IjQ0IiBoZWlnaHQ9Ijg4IiByeD0iMTQiIGZpbGw9IiNmZmU3YTAiLz4KICA8L2c+CgogIDwhLS0gcmVmbGVjdGlvbnMgLS0+CiAgPGVsbGlwc2UgY3g9IjQwMCIgY3k9IjcwMCIgcng9IjI0MCIgcnk9IjYwIiBmaWxsPSIjZmY1ZmEyIiBvcGFjaXR5PSIuMjIiIGZpbHRlcj0idXJsKCNiMjgpIi8+CiAgPGcgc3Ryb2tlPSIjZmZmIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii4yIj4KICAgIDxwYXRoIGQ9Ik0xMjAgNjAgTDk2IDE1MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cGF0aCBkPSJNMjMwIDExMCBMMjEwIDE3NiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDxwYXRoIGQ9Ik02NzYgOTYgTDY1NiAxNjgiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHBhdGggZD0iTTU4NCAxNTAgTDU2NiAyMTQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cGF0aCBkPSJNMTgyIDI1MCBMMTY2IDMwNiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik03MjQgMzAwIEw3MTAgMzUyIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwvZz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjA2IiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg=="/>
+      <rect x="104" y="304" width="150" height="150" fill="#ffffff" fill-opacity="0.03"/>
+    </g>
+    <rect x="105" y="305" width="148" height="148" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2"/>
+    <text x="490" y="324" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#a78bfa" opacity="0.9" text-anchor="end">уходит</text>
+    <text x="274" y="350" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="27" font-weight="700" fill="#ffffff" opacity="0.95" letter-spacing="-0.6">Midnight Drive</text>
+    <text x="274" y="384" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="21" font-weight="500" fill="#ffffff" opacity="0.58">Neon Vesper</text>
+    <g><rect x="274" y="406" width="84" height="36" rx="18" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.46"/><text x="316" y="429.43" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff" opacity="0.92" text-anchor="middle" textLength="55.8" lengthAdjust="spacingAndGlyphs">112 BPM</text></g>
+<g><rect x="366" y="406" width="48" height="36" rx="18" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.46"/><text x="390" y="429.43" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff" opacity="0.92" text-anchor="middle" textLength="19.53" lengthAdjust="spacingAndGlyphs">8A</text></g>
+  </g>
+    <g>
+    <rect x="564" y="280" width="436" height="198" rx="32" fill="url(#trPanel)" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <rect x="565" y="281" width="434" height="54" rx="31" fill="#ffffff" fill-opacity="0.028"/>
+    <g clip-path="url(#trClipB)">
+      <image x="588" y="304" width="150" height="150" preserveAspectRatio="xMidYMid slice" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIiB2aWV3Qm94PSIwIDAgODAwIDgwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyYjE0NTQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjMyIiBzdG9wLWNvbG9yPSIjYjIzMzdmIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41OCIgc3RvcC1jb2xvcj0iI2ZmN2E1OSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNzgiIHN0b3AtY29sb3I9IiNmZmM0NmIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWM0ZjZlIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPHJhZGlhbEdyYWRpZW50IGlkPSJzdW5HbG93IiBjeD0iMC41IiBjeT0iMC41IiByPSIwLjUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYzYjAiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC40IiBzdG9wLWNvbG9yPSIjZmZkMTY2IiBzdG9wLW9wYWNpdHk9Ii41NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjhhNWIiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic3VuIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZjhkNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiNmZmQxNjYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmY3YjU0Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ3MSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzYjFkNmUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTYyMTRkIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ3MiIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjNmNmIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDgyMTNmIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ3MyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwYjZlODMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYyYTQ0Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ3NCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwYThhOGYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDQxYjMxIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJmb2FtIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41IiBzdG9wLWNvbG9yPSIjZmZlOWM5IiBzdG9wLW9wYWNpdHk9Ii45Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGZpbHRlciBpZD0iYjEwIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxMCIvPjwvZmlsdGVyPgogICAgPGZpbHRlciBpZD0iYjMiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjMiLz48L2ZpbHRlcj4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9InVybCgjc2t5KSIvPgogIDxjaXJjbGUgY3g9IjQwMCIgY3k9IjMzMCIgcj0iMjcwIiBmaWxsPSJ1cmwoI3N1bkdsb3cpIiBmaWx0ZXI9InVybCgjYjEwKSIvPgogIDxjaXJjbGUgY3g9IjQwMCIgY3k9IjMyMiIgcj0iMTQ4IiBmaWxsPSJ1cmwoI3N1bikiLz4KICA8ZyBvcGFjaXR5PSIuNSIgZmlsbD0iI2ZmZDlhMCI+CiAgICA8cmVjdCB4PSIxNDAiIHk9IjI4MCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI3IiByeD0iMy41Ii8+CiAgICA8cmVjdCB4PSI0OTAiIHk9IjI1MCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI2IiByeD0iMyIvPgogICAgPHJlY3QgeD0iMTgwIiB5PSIzNjAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNyIgcng9IjMuNSIvPgogICAgPHJlY3QgeD0iNTIwIiB5PSIzNDgiIHdpZHRoPSIxNzAiIGhlaWdodD0iNiIgcng9IjMiLz4KICA8L2c+CgogIDwhLS0gd2F2ZSBsYXllcnMgLS0+CiAgPHBhdGggZD0iTTAgNDcwIEMgMTMwIDQyMCAyMzAgNTIwIDM4MCA0ODAgQyA1MjAgNDQ0IDY0MCA1MDAgODAwIDQ1MiBMODAwIDgwMCBMMCA4MDAgWiIgZmlsbD0idXJsKCN3MSkiLz4KICA8cGF0aCBkPSJNMCA0NzAgQyAxMzAgNDIwIDIzMCA1MjAgMzgwIDQ4MCBDIDUyMCA0NDQgNjQwIDUwMCA4MDAgNDUyIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZm9hbSkiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjU1Ii8+CgogIDxwYXRoIGQ9Ik0wIDU0NSBDIDE1MCA0OTAgMjkwIDYwMCA0NDAgNTQ4IEMgNTgwIDUwMCA2OTAgNTYwIDgwMCA1MjAgTDgwMCA4MDAgTDAgODAwIFoiIGZpbGw9InVybCgjdzIpIi8+CiAgPHBhdGggZD0iTTAgNTQ1IEMgMTUwIDQ5MCAyOTAgNjAwIDQ0MCA1NDggQyA1ODAgNTAwIDY5MCA1NjAgODAwIDUyMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2ZvYW0pIiBzdHJva2Utd2lkdGg9IjUiIG9wYWNpdHk9Ii42NSIvPgoKICA8cGF0aCBkPSJNMCA2MjggQyAxNzAgNTcwIDMwMCA2OTAgNDcwIDYzMCBDIDYxMCA1ODIgNzEwIDY0MCA4MDAgNjA0IEw4MDAgODAwIEwwIDgwMCBaIiBmaWxsPSJ1cmwoI3czKSIvPgogIDxwYXRoIGQ9Ik0wIDYyOCBDIDE3MCA1NzAgMzAwIDY5MCA0NzAgNjMwIEMgNjEwIDU4MiA3MTAgNjQwIDgwMCA2MDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNmb2FtKSIgc3Ryb2tlLXdpZHRoPSI2IiBvcGFjaXR5PSIuNzUiLz4KCiAgPHBhdGggZD0iTTAgNzEyIEMgMTYwIDY2NCAzMzAgNzcwIDUwMCA3MTIgQyA2NDAgNjY0IDczMCA3MTYgODAwIDY5MCBMODAwIDgwMCBMMCA4MDAgWiIgZmlsbD0idXJsKCN3NCkiLz4KICA8cGF0aCBkPSJNMCA3MTIgQyAxNjAgNjY0IDMzMCA3NzAgNTAwIDcxMiBDIDY0MCA2NjQgNzMwIDcxNiA4MDAgNjkwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZm9hbSkiIHN0cm9rZS13aWR0aD0iNyIgb3BhY2l0eT0iLjgiLz4KCiAgPCEtLSBjdXJsaW5nIHdhdmUgY3Jlc3QgLS0+CiAgPHBhdGggZD0iTTk2IDYxMiBDIDE1MCA1NDAgMjQ2IDUyMCAzMTIgNTY2IEMgMjY4IDU1OCAyMjQgNTc0IDE5NiA2MTIgQyAyNTAgNjA2IDI4NiA2MjYgMzA2IDY2NCBDIDIzNiA2NDggMTU4IDY1MiA5NiA2MTIgWiIgZmlsbD0iIzBhNmY4NiIgb3BhY2l0eT0iLjg1Ii8+CiAgPHBhdGggZD0iTTk2IDYxMiBDIDE1MCA1NDAgMjQ2IDUyMCAzMTIgNTY2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmY1ZTEiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuOSIvPgoKICA8IS0tIHN1biByZWZsZWN0aW9uIC0tPgogIDxnIGZpbGw9IiNmZmU5YjAiIG9wYWNpdHk9Ii42NSIgZmlsdGVyPSJ1cmwoI2IzKSI+CiAgICA8ZWxsaXBzZSBjeD0iNDAwIiBjeT0iNTEyIiByeD0iODYiIHJ5PSIxMCIvPgogICAgPGVsbGlwc2UgY3g9IjQwMCIgY3k9IjU2NiIgcng9IjY0IiByeT0iOCIvPgogICAgPGVsbGlwc2UgY3g9IjQwMCIgY3k9IjY0MCIgcng9IjkyIiByeT0iOSIvPgogICAgPGVsbGlwc2UgY3g9IjQwMiIgY3k9IjcyOCIgcng9IjU2IiByeT0iNyIvPgogIDwvZz4KCiAgPCEtLSBmb2FtIGRvdHMgJiBzcGFya2xlcyAtLT4KICA8ZyBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuOCI+CiAgICA8Y2lyY2xlIGN4PSIxNzIiIGN5PSI1NjAiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOTYiIGN5PSI1ODAiIHI9IjIiLz48Y2lyY2xlIGN4PSIyMzgiIGN5PSI2MDAiIHI9IjIuNCIvPgogICAgPGNpcmNsZSBjeD0iNjAwIiBjeT0iNTYwIiByPSIyLjQiLz48Y2lyY2xlIGN4PSI2MjgiIGN5PSI1ODQiIHI9IjMiLz48Y2lyY2xlIGN4PSI2NjQiIGN5PSI2MDQiIHI9IjIiLz4KICAgIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjY3MCIgcj0iMi42Ii8+PGNpcmNsZSBjeD0iNTA0IiBjeT0iNjY4IiByPSIyLjIiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSI2OTAiIHI9IjMiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZjZkYSI+CiAgICA8cGF0aCBkPSJNNjQwIDEyMCBsNSAxNCAxNCA1IC0xNCA1IC01IDE0IC01LTE0IC0xNC01IDE0LTV6IiBvcGFjaXR5PSIuOSIvPgogICAgPHBhdGggZD0iTTE1MCAxNjAgbDMuNSAxMCAxMCAzLjUgLTEwIDMuNSAtMy41IDEwIC0zLjUtMTAgLTEwLTMuNSAxMC0zLjV6IiBvcGFjaXR5PSIuNzUiLz4KICA8L2c+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4wNiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo="/>
+      <rect x="588" y="304" width="150" height="150" fill="#ffffff" fill-opacity="0.03"/>
+    </g>
+    <rect x="589" y="305" width="148" height="148" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2"/>
+    <text x="974" y="324" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#67e8f9" opacity="0.9" text-anchor="end">входит</text>
+    <text x="758" y="350" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="27" font-weight="700" fill="#ffffff" opacity="0.95" letter-spacing="-0.6">Solar Tide</text>
+    <text x="758" y="384" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="21" font-weight="500" fill="#ffffff" opacity="0.58">Mira Sol</text>
+    <g><rect x="758" y="406" width="85" height="36" rx="18" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.46"/><text x="800.5" y="429.43" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff" opacity="0.92" text-anchor="middle" textLength="56.42" lengthAdjust="spacingAndGlyphs">98 BPM</text></g>
+<g><rect x="851" y="406" width="48" height="36" rx="18" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.46"/><text x="875" y="429.43" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff" opacity="0.92" text-anchor="middle" textLength="19.53" lengthAdjust="spacingAndGlyphs">5B</text></g>
+  </g>
+  </g>
+
+  <!-- glowing connector badge -->
+  <circle cx="540" cy="379" r="34" fill="#67e8f9" opacity="0.4" filter="url(#trConnectorBlur)"/>
+  <g filter="url(#trConnectorShadow)">
+    <circle cx="540" cy="379" r="27" fill="url(#trConnector)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1.5"/>
+  </g>
+  <path d="M 530 379 H 549 M 541 370.5 L 549.5 379 L 541 387.5" fill="none" stroke="#0b0916" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- waveform blend panel -->
+  <g filter="url(#trPanelShadow)">
+    <rect x="80" y="520" width="920" height="332" rx="34" fill="url(#trWavePanel)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.2"/>
+  </g>
+  <rect x="81" y="521" width="918" height="60" rx="33" fill="#ffffff" fill-opacity="0.022"/>
+
+  <!-- panel labels -->
+  <circle cx="116" cy="551" r="4" fill="#a78bfa"/>
+  <text x="127" y="556" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#c4b5fd" opacity="0.9">A · Midnight Drive</text>
+  <text x="540" y="556" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" opacity="0.44" text-anchor="middle" letter-spacing="1.2">зона микса · 8 тактов</text>
+  <text x="948" y="556" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#a5f3fc" opacity="0.9" text-anchor="end">B · Solar Tide</text>
+  <circle cx="958" cy="551" r="4" fill="#67e8f9"/>
+
+  <!-- overlap tint + beat grid + waveforms -->
+  <rect x="356" y="578" width="304" height="220" rx="18" fill="url(#trOverlapFill)" stroke="#c4b5fd" stroke-opacity="0.2" stroke-width="1.2"/>
+  <line x1="112" y1="690" x2="968" y2="690" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.07" stroke-linecap="round"/>
+  <g filter="url(#trWaveGlow)">
+    <rect x="133.41" y="687.78" width="4" height="4.43" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="140.09" y="682.97" width="4" height="14.06" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="146.78" y="674.62" width="4" height="30.76" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="153.47" y="669.08" width="4" height="41.84" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="160.16" y="662.58" width="4" height="54.83" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="166.84" y="661.19" width="4" height="57.61" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="173.53" y="652.36" width="4" height="75.28" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="180.22" y="645.59" width="4" height="88.82" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="186.91" y="648.71" width="4" height="82.58" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="193.59" y="635.47" width="4" height="109.06" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="200.28" y="656.52" width="4" height="66.96" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="206.97" y="653.38" width="4" height="73.24" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="213.66" y="651.58" width="4" height="76.84" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="220.34" y="648.14" width="4" height="83.73" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="227.03" y="638.37" width="4" height="103.25" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="233.72" y="648.05" width="4" height="83.9" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="240.41" y="641.29" width="4" height="97.43" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="247.09" y="649.35" width="4" height="81.31" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="253.78" y="627.28" width="4" height="125.43" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="260.47" y="633.96" width="4" height="112.08" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="267.16" y="637.13" width="4" height="105.74" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="273.84" y="632.41" width="4" height="115.17" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="280.53" y="649.13" width="4" height="81.74" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="287.22" y="631.04" width="4" height="117.92" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="293.91" y="637.71" width="4" height="104.58" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="300.59" y="636.45" width="4" height="107.11" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="307.28" y="647.32" width="4" height="85.36" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="313.97" y="657.74" width="4" height="64.52" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="320.66" y="661.51" width="4" height="56.97" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="327.34" y="647.12" width="4" height="85.75" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="334.03" y="649.33" width="4" height="81.33" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="340.72" y="651.87" width="4" height="76.27" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="347.41" y="641.35" width="4" height="97.31" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="354.09" y="650.38" width="4" height="79.23" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="360.78" y="634.62" width="4" height="110.75" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="367.47" y="632.87" width="4" height="114.27" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="374.16" y="626" width="4" height="128" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="380.84" y="632.48" width="4" height="115.04" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="387.53" y="641.97" width="4" height="96.07" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="394.22" y="645.86" width="4" height="88.28" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="400.91" y="645" width="4" height="89.99" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="407.59" y="633.31" width="4" height="113.38" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="414.28" y="640.77" width="4" height="98.46" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="420.97" y="648.62" width="4" height="82.77" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="427.66" y="661.85" width="4" height="56.29" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="434.34" y="655.97" width="4" height="68.06" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="441.03" y="644.06" width="4" height="91.87" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="447.72" y="642.7" width="4" height="94.59" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="454.41" y="635.48" width="4" height="109.04" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="461.09" y="651.65" width="4" height="76.69" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="467.78" y="645.86" width="4" height="88.27" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="474.47" y="639.93" width="4" height="100.14" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="481.16" y="634.8" width="4" height="110.41" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="487.84" y="640.17" width="4" height="99.65" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="494.53" y="643.45" width="4" height="93.11" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="501.22" y="649.37" width="4" height="81.26" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="507.91" y="655.62" width="4" height="68.77" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="514.59" y="649.4" width="4" height="81.19" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="521.28" y="654.93" width="4" height="70.14" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="527.97" y="659.41" width="4" height="61.19" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="534.66" y="673.98" width="4" height="32.04" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="541.34" y="677.6" width="4" height="24.8" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="548.03" y="670.86" width="4" height="38.29" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="554.72" y="670.8" width="4" height="38.39" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="561.41" y="671.91" width="4" height="36.19" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="568.09" y="676.66" width="4" height="26.67" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="574.78" y="678.6" width="4" height="22.81" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="581.47" y="678.54" width="4" height="22.93" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="588.16" y="678.46" width="4" height="23.09" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="594.84" y="680.05" width="4" height="19.9" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="601.53" y="683.42" width="4" height="13.16" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="608.22" y="684.63" width="4" height="10.74" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="614.91" y="687.54" width="4" height="4.92" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="621.59" y="687.18" width="4" height="5.64" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="628.28" y="688.59" width="4" height="2.81" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="634.97" y="688.6" width="4" height="2.8" rx="2" fill="url(#trWaveOut)"/>
+    <rect x="374.16" y="688.6" width="4" height="2.8" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="380.84" y="688.04" width="4" height="3.92" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="387.53" y="687.9" width="4" height="4.19" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="394.22" y="685.85" width="4" height="8.31" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="400.91" y="685.98" width="4" height="8.05" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="407.59" y="685.57" width="4" height="8.86" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="414.28" y="683.32" width="4" height="13.36" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="420.97" y="680.79" width="4" height="18.42" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="427.66" y="673.9" width="4" height="32.21" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="434.34" y="676.18" width="4" height="27.63" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="441.03" y="672.43" width="4" height="35.14" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="447.72" y="672.33" width="4" height="35.35" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="454.41" y="663.32" width="4" height="53.37" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="461.09" y="658.57" width="4" height="62.86" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="467.78" y="662.66" width="4" height="54.68" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="474.47" y="657.97" width="4" height="64.07" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="481.16" y="669.55" width="4" height="40.9" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="487.84" y="655.54" width="4" height="68.92" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="494.53" y="656.52" width="4" height="66.96" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="501.22" y="647.45" width="4" height="85.1" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="507.91" y="660.98" width="4" height="58.05" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="514.59" y="665.58" width="4" height="48.85" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="521.28" y="659.16" width="4" height="61.67" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="527.97" y="657.73" width="4" height="64.54" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="534.66" y="637.41" width="4" height="105.17" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="541.34" y="649.1" width="4" height="81.8" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="548.03" y="638.31" width="4" height="103.39" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="554.72" y="652.53" width="4" height="74.93" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="561.41" y="637.37" width="4" height="105.26" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="568.09" y="636.33" width="4" height="107.34" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="574.78" y="631.81" width="4" height="116.38" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="581.47" y="641.56" width="4" height="96.89" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="588.16" y="657.91" width="4" height="64.18" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="594.84" y="642.44" width="4" height="95.12" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="601.53" y="646.48" width="4" height="87.03" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="608.22" y="647.38" width="4" height="85.24" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="614.91" y="651.96" width="4" height="76.09" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="621.59" y="660.17" width="4" height="59.66" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="628.28" y="654.14" width="4" height="71.72" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="634.97" y="650.42" width="4" height="79.17" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="641.66" y="639.33" width="4" height="101.35" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="648.34" y="647.77" width="4" height="84.47" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="655.03" y="633.96" width="4" height="112.08" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="661.72" y="647.77" width="4" height="84.46" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="668.41" y="643.3" width="4" height="93.4" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="675.09" y="638.35" width="4" height="103.31" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="681.78" y="636.12" width="4" height="107.77" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="688.47" y="640.29" width="4" height="99.43" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="695.16" y="643.81" width="4" height="92.38" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="701.84" y="649.57" width="4" height="80.85" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="708.53" y="650.04" width="4" height="79.93" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="715.22" y="646.89" width="4" height="86.22" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="721.91" y="652.04" width="4" height="75.92" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="728.59" y="650.76" width="4" height="78.48" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="735.28" y="659.38" width="4" height="61.24" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="741.97" y="660.82" width="4" height="58.35" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="748.66" y="649.76" width="4" height="80.47" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="755.34" y="646.24" width="4" height="87.52" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="762.03" y="636.89" width="4" height="106.22" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="768.72" y="640.41" width="4" height="99.18" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="775.41" y="641.33" width="4" height="97.34" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="782.09" y="637.21" width="4" height="105.59" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="788.78" y="636.33" width="4" height="107.34" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="795.47" y="630.83" width="4" height="118.34" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="802.16" y="645.75" width="4" height="88.51" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="808.84" y="649.57" width="4" height="80.85" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="815.53" y="648.39" width="4" height="83.21" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="822.22" y="640.68" width="4" height="98.64" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="828.91" y="637.45" width="4" height="105.09" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="835.59" y="647.59" width="4" height="84.82" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="842.28" y="660.03" width="4" height="59.93" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="848.97" y="672.21" width="4" height="35.57" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="855.66" y="647.14" width="4" height="85.72" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="862.34" y="642.56" width="4" height="94.88" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="869.03" y="640.82" width="4" height="98.36" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="875.72" y="637.2" width="4" height="105.6" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="882.41" y="648.2" width="4" height="83.6" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="889.09" y="638.71" width="4" height="102.58" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="895.78" y="638.41" width="4" height="103.18" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="902.47" y="636.91" width="4" height="106.18" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="909.16" y="645.07" width="4" height="89.86" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="915.84" y="639.06" width="4" height="101.88" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="922.53" y="655.42" width="4" height="69.17" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="929.22" y="649.13" width="4" height="81.73" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="935.91" y="655.16" width="4" height="69.69" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="942.59" y="656.91" width="4" height="66.17" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="949.28" y="664.61" width="4" height="50.77" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="955.97" y="679.18" width="4" height="21.64" rx="2" fill="url(#trWaveIn)"/>
+    <rect x="962.66" y="668.13" width="4" height="43.75" rx="2" fill="url(#trWaveIn)"/>
+  </g>
+  <line x1="356" y1="578" x2="356" y2="798" stroke="#e4dcff" stroke-width="1.6" stroke-opacity="0.4" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <line x1="394" y1="578" x2="394" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="432" y1="578" x2="432" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="470" y1="578" x2="470" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="508" y1="578" x2="508" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="546" y1="578" x2="546" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="584" y1="578" x2="584" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="622" y1="578" x2="622" y2="798" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.15" stroke-linecap="round"/>
+  <line x1="660" y1="578" x2="660" y2="798" stroke="#e4dcff" stroke-width="1.6" stroke-opacity="0.4" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <text x="375" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">1</text>
+  <text x="413" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">2</text>
+  <text x="451" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">3</text>
+  <text x="489" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">4</text>
+  <text x="527" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">5</text>
+  <text x="565" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">6</text>
+  <text x="603" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">7</text>
+  <text x="641" y="785" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff" opacity="0.3" text-anchor="middle">8</text>
+
+  <!-- transition chips -->
+  <g><rect x="206.5" y="878" width="137" height="44" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.15"/><circle cx="231.9" cy="900" r="4.4" fill="#a78bfa"/><text x="243.52" y="906.65" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff" opacity="0.86" textLength="78.28" lengthAdjust="spacingAndGlyphs">8 тактов</text></g>
+<g><rect x="357.5" y="878" width="165" height="44" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.15"/><circle cx="382.9" cy="900" r="4.4" fill="#67e8f9"/><text x="394.52" y="906.65" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff" opacity="0.86" textLength="106.78" lengthAdjust="spacingAndGlyphs">equal-power</text></g>
+<g><rect x="536.5" y="878" width="152" height="44" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.15"/><circle cx="561.9" cy="900" r="4.4" fill="#fbd45c"/><text x="573.52" y="906.65" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff" opacity="0.86" textLength="93.1" lengthAdjust="spacingAndGlyphs">bass swap</text></g>
+<g><rect x="702.5" y="878" width="171" height="44" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.15"/><circle cx="727.9" cy="900" r="4.4" fill="#f472b6"/><text x="739.52" y="906.65" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff" opacity="0.86" textLength="112.48" lengthAdjust="spacingAndGlyphs">tempo match</text></g>
+
+  <!-- bottom math tiles -->
+  <g filter="url(#trPanelShadow)">
+    <rect x="80" y="952" width="448" height="204" rx="32" fill="url(#trTile)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.2"/>
+    <rect x="552" y="952" width="448" height="204" rx="32" fill="url(#trTile)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.2"/>
+  </g>
+  <rect x="81" y="953" width="446" height="52" rx="31" fill="#ffffff" fill-opacity="0.022"/>
+  <rect x="553" y="953" width="446" height="52" rx="31" fill="#ffffff" fill-opacity="0.022"/>
+
+  <!-- tempo math -->
+  <text x="108" y="992" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#a78bfa" opacity="0.9" letter-spacing="2.4">ТЕМП · BPM</text>
+  <rect x="390" y="970" width="114" height="30" rx="15" fill="#fbd45c" fill-opacity="0.1" stroke="#fbd45c" stroke-opacity="0.32" stroke-width="1.1"/>
+  <text x="447" y="990" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#fbd45c" opacity="0.92" text-anchor="middle">Δ −12.5%</text>
+  <text x="106" y="1058" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="50" font-weight="800" fill="url(#trBpmGrad)" letter-spacing="-1.6">BPM 112 → 98</text>
+  <text x="108" y="1096" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="18.5" font-weight="500" fill="#ffffff" opacity="0.58">темп входящего подтянут: 98 → 112</text>
+  <text x="108" y="1128" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#ffffff" opacity="0.32">входящий ускоряется на +14.3% · разница −12.5%</text>
+
+  <!-- camelot math -->
+  <text x="580" y="992" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#67e8f9" opacity="0.9" letter-spacing="2.4">CAMELOT</text>
+  <rect x="862" y="970" width="114" height="30" rx="15" fill="#86efac" fill-opacity="0.09" stroke="#86efac" stroke-opacity="0.3" stroke-width="1.1"/>
+  <text x="919" y="990" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#86efac" opacity="0.92" text-anchor="middle">совместимо</text>
+  <text x="578" y="1058" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="60" font-weight="800" fill="url(#trCamGrad)" letter-spacing="-1.5">8A → 5B</text>
+  <text x="580" y="1096" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="18.5" font-weight="500" fill="#ffffff" opacity="0.58">соседние тональности на колесе</text>
+  <text x="580" y="1128" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#ffffff" opacity="0.32">A · 8A → B · 5B · плавный переход без диссонанса</text>
+  <g fill="none">
+    <circle cx="940" cy="1058" r="38" fill="none" stroke="#67e8f9" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle cx="940" cy="1058" r="27" fill="none" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.4" stroke-dasharray="3 6"/>
+    <circle cx="940" cy="1058" r="15" fill="none" stroke="#fbd45c" stroke-opacity="0.3" stroke-width="1.4"/>
+    <circle cx="940" cy="1033" r="3.2" fill="#67e8f9" stroke="none"/>
+    <circle cx="968" cy="1073" r="2.6" fill="#a78bfa" stroke="none"/>
+    <circle cx="940" cy="1058" r="2.4" fill="#ffffff" opacity="0.7" stroke="none"/>
+  </g>
+
+  <!-- footer -->
+  <rect x="80" y="1216" width="920" height="1.4" fill="url(#trFootLine)"/>
+  <g transform="translate(80 1248) scale(0.5313)">
+  <defs>
+    <linearGradient id="trFooterBrand-bg" x1="7.5" y1="5" x2="56.25" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1b1740"/><stop offset="0.55" stop-color="#0e1128"/><stop offset="1" stop-color="#070a16"/></linearGradient>
+    <radialGradient id="trFooterBrand-glow" cx="0" cy="0" r="1" gradientTransform="translate(26.9 26.9) rotate(90) scale(33.8)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trFooterBrand-moon" x1="11.9" y1="14.4" x2="45" y2="51.9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e4dcff"/><stop offset="0.35" stop-color="#a78bfa"/><stop offset="0.72" stop-color="#7dd3fc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <linearGradient id="trFooterBrand-play" x1="35" y1="27.5" x2="47.5" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#ffc93c"/></linearGradient>
+    <mask id="trFooterBrand-mask"><rect width="64" height="64" fill="#ffffff"/><circle cx="35.4" cy="27.4" r="16.4" fill="#000000"/></mask>
+    <filter id="trFooterBrand-shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="1" stdDeviation="1.3" flood-color="#8b5cf6" flood-opacity="0.55"/></filter>
+  </defs>
+  <rect width="64" height="64" rx="14.2" fill="url(#trFooterBrand-bg)"/>
+  <rect width="64" height="64" rx="14.2" fill="url(#trFooterBrand-glow)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.7" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+  <g filter="url(#trFooterBrand-shadow)"><circle cx="29.4" cy="33.8" r="18.75" fill="url(#trFooterBrand-moon)" mask="url(#trFooterBrand-mask)"/></g>
+  <path d="M 36.5 28.2 L 46.6 33.3 L 36.5 38.4 Z" fill="url(#trFooterBrand-play)" stroke="url(#trFooterBrand-play)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ffe98a"><path d="M 48.25 14.9 l 0.94 2.5 2.5 0.94 -2.5 0.94 -0.94 2.5 -0.94 -2.5 -2.5 -0.94 2.5 -0.94 z" opacity="0.92"/><circle cx="43.7" cy="11.9" r="0.69" opacity="0.7"/><circle cx="53.2" cy="19.7" r="0.5" opacity="0.6"/></g>
+</g>
+  <text x="123" y="1277" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="27" font-weight="800" fill="#ffffff" opacity="0.92" letter-spacing="-0.5">nJleep</text>
+  <text x="540" y="1277" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#ffffff" opacity="0.27" text-anchor="middle" letter-spacing="3">BEATMATCH TRANSITION</text>
+  <text x="1000" y="1277" font-family="Manrope, 'Segoe UI', Inter, system-ui, sans-serif" font-size="22" font-weight="400" fill="#ffffff" opacity="0.42" text-anchor="end">24 декабря 2026</text>
+  
+</svg>
